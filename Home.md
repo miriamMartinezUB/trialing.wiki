@@ -16,3 +16,8 @@ This is a cross-platform application, which has been manually tested on chrome a
 - **Views**: All the components that are used can be found in various parts of the application.
 
 Outside lib we can find the images inside assets/images and the jsons with the texts inside locale.
+
+**Things that are missing:**
+- Unit tests.
+- Implementation of reminders for iOS, see why they don't work on android if the application is not in the background or open.
+- Improve documentation.
