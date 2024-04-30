@@ -22,3 +22,4 @@ Outside lib we can find the images inside assets/images and the jsons with the t
 - Unit tests.
 - Implementation of reminders for iOS, see why they don't work on android if the application is not in the background or open.
 - Improve documentation.
+- Add medication details view, like the prospectus view.
