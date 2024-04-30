@@ -6,6 +6,7 @@ This is a cross-platform application, which has been manually tested on chrome a
 - **Medication Log**: Users can record each dose taken and view their history.
 
 ### Code structure:
+[BloC](https://bloclibrary.dev/) has been used as state management, and it has been decided to separate the code by features.
 
 - **Common**: We have all the common services and BloC that will be used throughout the application, inside the set_up file we can see how all the services and Bloc Providers are initialised.
 - **Data**: We find a local database where we fill in the necessary static data of the application, such as medicines for example.
